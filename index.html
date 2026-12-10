@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, inital-scale=1.0">
+  <title>My Personal Potfolio</title>
+
+  <style>
+    * {margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+       scroll-behavior: smooth;}
+
+    body {font-family: Arial, sans-serif;
+          background-color: #A865B5;
+          color: #263248;
+          line-height: 1.7;}
+
+    /* Navigation */
+    nav {background-color: #172554;
+         padding: 18px 8%;
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         flex-wrap: wrap;}
+
+    nav h2 {color: white;}
+
+    nav a {color: white; 
+           text-decoration: none;
+           margin-left: 18px;
+           font-size: 14px;}
+
+    nav a:hover {color: #93c5fd;}
+
+    /* Main sections */
+    section{padding: 65px 10%;}
+
+    h2 {color: #1e3a8a;
+        margin-bottom: 20px;}
+
+    /* Home */
+    #home {min-height: 420px;
+           background-color: #dbeafe;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           gap: 45px;
+           flex-wrap: wrap;}
+
+    #home img {width: 190px;
+               height: 190px;
+               border-radius: 50%;
+               object-fit: cover;
+               border: 5px solid white;}
+
+    .home-text h1 {font-size: 36px;
+                  color: #172554;}
+
+    .home-text p {max-width: 500px;}
+
+    /* Cards */
+    .card-container {display: flex;
+                     flex-wrap: wrap;
+                     gap: 20px;}
+
+    .card {background: white;
+           padding: 22px;
+           border-radius: 10px;
+           flex: 1 1 250px;
+           box-shadow: 0 3px 10px rgba(0,0,0,0.07);}
+
+   .card h3 {color: #1e40af;
+             margin-bottom: 10px;}
+
+    /* Skills */
+    .skills span {display: inline-block;
+                  background: #dbeafe;
+                  color: #1e3a8a;
+                  paddinf: 8px 15px;
+                  margin: 6px;
+                  border-radius: 20px;}
+
+    /* Contact */
+    #contact {backgroun-color: #dbeafe;}
+
+    footer {text-align: center;
+            background: #172554;
+            color: white;
+            padding: 20px;}
+
+    /* Mobile responsive */
+    @media (max-width: 600px) {
+      nav {flex-direction: column;
+           gap: 12px;}
+
+      nav a {margin: 5px;
+             display: inline-block;}
+
+      #home {text-align: center;}
+
+      .home-text h1 {font-size: 28px;}
+
+      section {padding: 45px 7%;}
+    }     
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h2>My Portfolio</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <img src="profile.jpg" alt="My Profile Photo">
+
+    <div class="home-text">
+      <h1>Hello, I'm Nur Syakirin binti Muhd Sharil</h1>
+      <h3>Data Science Student</h3>
+      <p>
+        I am a third year university student passionate about data 
+        science, technology and problem-solving. I enjoy exploring 
+        data and developing innovative solutions through technology.
+      </p>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am currently pursuing Bachelor of Computer Science (Data Science)
+      in Universiti Malaya. I am interested in data analytics, machine learning,
+      data visualization and cloud computing. I enjoy learning new skills and
+      technologies, and applying my knowledge to solve real-world problems.
+    </p>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+      <span>Python</span>
+      <span>Java</span>
+      <span>SQL</span>
+      <span>R Programming</span>
+      <span>Power BI</span>
+      <span>Tableau</span>
+      <span>Microsoft Excel</span>
+      <span>Hadoop</span>
+      <span>Machine Learning</span>
+      <span>Data Visualization</span>
+      <span>Data Analytics</span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>Employee Length of Service Prediction</h3>
+        <p>
+          Developed a machine learning model to
+          predict employee length of service and
+          presented insights through an interactive
+          Power BI dashboard.
+        </p>
+        <p><strong>Tools:</strong> Python, Scikit-learn, Power BI</p>
+
+        <p>
+          Developed a predictive machine learning model to
+          identify potential complications and mortality risks
+          among myocardial infarction patients. The project 
+          involved data preprocessing, EDA and predictive
+          modelling to uncover important factors associated with
+          patient outcomes and support data-driven healthcare
+          decision making.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Email:
+      <a href="mailto:sy4kirinsh4ril@gmail.com">
+        sy4kirinsh4ril@gmail.com
+      </a>
+    </p>
+
+    <p>GitHub:
+      <a href="https://github.com/sykrinshrl">
+        My GitHub Profile
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>(C) 2026 Nur Syakirin binti Muhd Sharil. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
